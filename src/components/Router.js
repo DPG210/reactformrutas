@@ -3,6 +3,7 @@ import React, { Component } from 'react';
 import Home from './Home';
 import Cine from './Cine';
 import Musica from './Musica';
+import FormSimple from './FormSimple';
 
 
 export default class Router extends Component {
@@ -13,6 +14,7 @@ export default class Router extends Component {
             <Route path="/" element={<Home/>}></Route>
             <Route path="/cine" element={<Cine/>}></Route>
             <Route path="/musica" element={<Musica/>}></Route>
+            <Route path="/formsimple" element={<FormSimple/>}></Route>
         </Routes>
       </BrowserRouter>
     )

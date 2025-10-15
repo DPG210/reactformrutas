@@ -13,6 +13,9 @@ export default class MenuRutas extends Component {
         <li>
             <a href='/musica'>Musica</a>
         </li>
+        <li>
+            <a href='/formsimple'>Formulario</a>
+        </li>
       </ul>
     )
   }
