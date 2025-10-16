@@ -16,6 +16,12 @@ export default class MenuRutas extends Component {
         <li>
             <a href='/formsimple'>Formulario</a>
         </li>
+        <li>
+            <a href='/collatz'>Formulario</a>
+        </li>
+        <li>
+            <a href='/tablamultiplicar'>TablaMultiplicar</a>
+        </li>
       </ul>
     )
   }
