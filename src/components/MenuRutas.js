@@ -22,6 +22,15 @@ export default class MenuRutas extends Component {
         <li>
             <a href='/tablamultiplicar'>TablaMultiplicar</a>
         </li>
+        <li>
+            <a href='/tablamultiplicar2'>TablaMultiplicar2</a>
+        </li>
+        <li>
+            <a href='/tablamultiplicar2profe'>TablaMultiplicar2profe</a>
+        </li>
+        <li>
+            <a href='/seleccionarmultiple'>Seleccionar multiples</a>
+        </li>
       </ul>
     )
   }

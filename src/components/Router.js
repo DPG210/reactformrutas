@@ -6,6 +6,9 @@ import Musica from './Musica';
 import FormSimple from './FormSimple';
 import Collatz from './Collatz';
 import TablaMultiplicar from './TablaMultiplicar';
+import TablaMultiplicar2 from './TablaMultiplicar2';
+import TablaMultiplicar2Profe from './TablaMultiplicar2Profe';
+import SeleccionarMultiple from './SeleccionarMultiple';
 
 
 export default class Router extends Component {
@@ -19,6 +22,9 @@ export default class Router extends Component {
             <Route path="/formsimple" element={<FormSimple/>}></Route>
             <Route path="/collatz" element={<Collatz/>}></Route>
             <Route path="/tablamultiplicar" element={<TablaMultiplicar/>}></Route>
+            <Route path="/tablamultiplicar2" element={<TablaMultiplicar2/>}></Route>
+            <Route path="/tablamultiplicar2profe" element={<TablaMultiplicar2Profe/>}></Route>
+            <Route path="/seleccionarmultiple" element={<SeleccionarMultiple/>}></Route>
         </Routes>
       </BrowserRouter>
     )
